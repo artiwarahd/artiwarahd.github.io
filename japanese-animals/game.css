@@ -74,7 +74,7 @@ h1 { margin-bottom: 9px; color: #233c2f; font: 800 clamp(37px, 5.65vw, 79px)/.99
 .card-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 15px; gap: 7px; }
 .arrow, .sound-button { display: inline-grid; place-items: center; width: 44px; height: 44px; flex: 0 0 auto; border: 1px solid #dfd7c0; border-radius: 13px; background: #f6f2e7; }
 .arrow:disabled { opacity: .42; }
-.steps { display: flex; align-items: center; justify-content: center; }
+.steps { display: flex; min-width: 0; align-items: center; justify-content: center; }
 .step { display: grid; place-items: center; width: clamp(17px, 2.8vw, 27px); height: 39px; padding: 0; border: 0; border-radius: 6px; background: transparent; }
 .step::before { content: ""; width: 8px; height: 8px; border-radius: 20px; background: #d6ccb6; }
 .step:hover::before { background: #8b9978; }
